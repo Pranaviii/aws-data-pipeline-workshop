@@ -230,7 +230,7 @@ Standardized:
 Exported transformed data into:
 
 ```text
-s3://<bucket-name>/processed/
+s3://pranavi-aws-workshop-2026/processed/
 ```
 
 Using:
