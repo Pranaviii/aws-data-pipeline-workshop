@@ -66,6 +66,8 @@ Raw CSV Dataset (Amazon S3/raw)
 
 ## Source Dataset
 
+Downloaded the uncleaned dataset form Kaggle dataset for cleaning.
+
 Movie and TV show metadata dataset containing:
 
 - Movie titles
@@ -75,6 +77,10 @@ Movie and TV show metadata dataset containing:
 - Runtime
 - Revenue/Gross
 - Cast information
+- One line description
+- votes
+- Runtime
+- Gross
 
 ---
 
